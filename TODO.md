@@ -1,0 +1,5 @@
+- [x] Remove produk route from routes/web.php
+- [x] Remove produk method from PageController.php
+- [x] Remove produk link from navigation bar in app.blade.php
+- [x] Remove produk link from footer menu in app.blade.php
+- [ ] Delete produk.blade.php view file
